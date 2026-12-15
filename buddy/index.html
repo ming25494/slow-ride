@@ -745,6 +745,7 @@ const defaults={place:'home',mode:'full',pet:'dog',walks:0,visits:0,coins:18,pla
 let data=structuredClone(defaults),panel=null,scene=null,walkTimer=0,clockTimer=0,walking=false,walkStarted=0,eventCount=0,notice='',busy=false;
 try{const old=JSON.parse(localStorage.getItem('buddy-cozy-world-v8')||'{}');data={...defaults,...old,pets:{dog:{...petDefs.dog,...old.pets?.dog},cat:{...petDefs.cat,...old.pets?.cat}},city:{...defaults.city,...old.city},tycoon:{...defaults.tycoon,...old.tycoon,positions:old.tycoon?.positions||defaults.tycoon.positions,cash:old.tycoon?.cash||defaults.tycoon.cash,owned:old.tycoon?.owned||{},houses:old.tycoon?.houses||{}},journal:Array.isArray(old.journal)?old.journal.slice(-24):[]}}catch{}
 if(!places.some(p=>p[0]===data.place))data.place='home';if(!data.pets[data.pet])data.pet='dog';data.mode=data.mode==='near'?'near':'full';
+data.tycoon.cash[0]=data.coins;
 for(const key of ['coins','plant','shells','flowers','tea','energy','walks','visits'])data[key]=Math.max(0,Math.min(key==='plant'||key==='energy'?100:99999,Number(data[key])||0));
 const save=()=>{try{localStorage.setItem('buddy-cozy-world-v8',JSON.stringify(data))}catch{}};
 const pet=()=>data.pets[data.pet], placeName=()=>places.find(p=>p[0]===data.place)[1];
