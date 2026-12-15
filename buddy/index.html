@@ -63,6 +63,11 @@ header{padding:calc(15px + env(safe-area-inset-top)) 17px 10px;gap:8px}.brand-lo
 @keyframes world-find-pulse{to{box-shadow:0 0 30px #fff0ae;background:#fff9df}}
 .world-extra{flex:1;min-height:0;overflow:auto;border-radius:18px;background:#fffaf2;padding:12px;color:#43594d;display:flex;flex-direction:column;gap:10px}.world-extra[hidden]{display:none}.world-extra button{border:1px solid #dfe2d2;border-radius:12px;background:#f4f3e8;color:#4c624d;padding:9px 11px;font-size:11px}.extra-head{display:flex;align-items:center;gap:9px;flex-shrink:0}.extra-head>div{flex:1;min-width:0}.extra-head b{font-size:14px}.extra-head small{display:block;font-size:9px;color:#83907a;margin-top:3px}.extra-head>span{font-size:9px;color:#927b50;white-space:nowrap}.extra-head>button{padding:7px 9px;white-space:nowrap}.city-map{position:relative;isolation:isolate;flex:1;min-height:220px;max-height:390px;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#cfe2ce,#e9e4c9 60%,#bfdbd5)}.city-map:before,.city-map:after{content:'';position:absolute;z-index:-1;background:#fff7d7;border:5px solid #ffffff90;border-radius:40px;transform:rotate(-22deg)}.city-map:before{width:130%;height:27px;left:-13%;top:45%}.city-map:after{width:25px;height:140%;left:59%;top:-20%;transform:rotate(28deg)}.city-road{position:absolute;height:12px;background:#fff8da;border:3px solid #ffffffa8;border-radius:20px;z-index:-1}.road-a{width:58%;left:13%;top:53%;transform:rotate(-28deg)}.road-b{width:48%;left:40%;top:43%;transform:rotate(28deg)}.road-c{width:56%;left:13%;top:25%;transform:rotate(7deg)}.city-stop{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;min-width:82px;box-shadow:0 4px 12px #45614322;padding:7px!important;background:#fffdf2!important;z-index:1}.city-stop i{font-size:21px;font-style:normal}.city-stop b{font-size:9px}.city-stop small{font-size:8px;color:#87917d}.city-stop.here{background:#dcebd4!important;border-color:#8aab7d!important;box-shadow:0 0 0 4px #c5dfb588}.city-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex-shrink:0}.city-ride,.city-errands{display:flex;flex-wrap:wrap;align-content:flex-start;gap:5px;padding:9px;border-radius:14px;background:#f4f1e5}.city-ride>b,.city-errands>b{width:100%;font-size:10px;margin-bottom:2px}.city-ride button{flex:1;min-width:42%;padding:7px 5px}.city-ride button.active{background:#547b64;color:#fff}.city-ride small{font-size:8px;opacity:.8}.city-errands p{width:100%;font-size:9px;line-height:1.5;color:#7b8371;margin:0}.city-errands button{flex:1;padding:7px 5px;font-size:9px}.tycoon-scores{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;flex-shrink:0}.tycoon-scores>span{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 3px;border-radius:12px;background:#f3f0e5;border:1px solid transparent}.tycoon-scores>span.turn{background:#e2edda;border-color:#9dbb8e}.tycoon-scores i{font-size:19px;font-style:normal}.tycoon-scores b{font-size:9px}.tycoon-scores small{font-size:8px;color:#827c68}.tycoon-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;flex:1;min-height:210px}.board-cell{position:relative;min-height:51px;padding:6px 4px;border-radius:10px;background:#f1eadb;border:1px solid #e6dcc9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px}.board-cell.property{background:#edf0df;border-top:4px solid #95b77c}.board-cell.chance{background:#f8e6c9}.board-cell.tax{background:#f5dddd}.board-cell.transit{background:#dcebf0}.board-cell b{font-size:9px}.board-cell small,.board-cell em,.board-cell span{font-size:7px;color:#7c806f;font-style:normal}.board-cell.occupied:after{content:'';position:absolute;right:4px;top:4px;width:7px;height:7px;border-radius:50%;background:#db8e69;box-shadow:0 0 0 2px #fff}.tycoon-turn{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px;border-radius:13px;background:#f2f0e4}.tycoon-turn p{width:100%;margin:0;font-size:10px}.tycoon-turn button{flex:1;padding:8px 5px}.tycoon-turn button:first-of-type{background:#547b64;color:#fff}.tycoon-turn button:disabled{opacity:.45}.tycoon-turn span{width:100%;font-size:8px;color:#817d6c;text-align:center}
 @media(max-width:450px){.world-extra{padding:9px;gap:7px}.extra-head{gap:5px}.extra-head b{font-size:12px}.extra-head small{font-size:8px}.extra-head>span{font-size:8px}.city-actions{grid-template-columns:1fr}.city-map{min-height:230px}.city-stop{min-width:69px;padding:6px 5px!important}.city-stop i{font-size:18px}.tycoon-board{gap:3px}.board-cell{min-height:45px;padding:4px 2px}.board-cell b{font-size:8px}.board-cell small,.board-cell em,.board-cell span{font-size:6px}}
+.world-mode-tabs{display:flex;gap:6px;padding:0 0 8px;flex:0 0 auto}.world-mode-tabs button{flex:1;border:1px solid #e1ded0;border-radius:13px;background:#fffaf0;color:#687660;padding:8px 4px;font-size:10px}.world-mode-tabs button.selected{background:#537862;color:white;border-color:#537862}.world-extra{min-height:0;overflow:auto;overscroll-behavior:contain}.world-extra button{touch-action:manipulation}.extra-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:0 0 auto}.extra-head>div{flex:1}.extra-head b{display:block;font-size:16px}.extra-head small{font-size:10px}.extra-eyebrow{display:block;font-size:8px;letter-spacing:1.5px;color:#a58b69;margin-bottom:3px}.city-meta{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:9px;color:#7c876d}.city-map{position:relative;isolation:isolate;flex:1 0 270px;min-height:270px;max-height:410px;border-radius:18px;overflow:hidden;background:#dce3c8}.city-ground{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.city-stop{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:75px;padding:7px 5px!important;background:#fffdf2!important;border:1px solid #fff!important;border-radius:13px!important;box-shadow:0 4px 12px #45614330;color:#405b4b!important;touch-action:manipulation}.city-stop i{font-size:18px;font-style:normal}.city-stop b{font-size:9px;white-space:nowrap}.city-stop small{font-size:8px;color:#808b73;white-space:nowrap}.city-stop.here{background:#dcebd4!important;border-color:#89a97c!important;box-shadow:0 0 0 3px #c5dfb588}.city-stop.delivery-target{border-color:#df9d70!important}.city-stop:disabled{opacity:.65}.city-player{position:absolute;z-index:5;transform:translate(-50%,-50%);display:flex;align-items:center;gap:2px;pointer-events:none}.city-player img{width:30px;height:38px;object-fit:cover;object-position:50% 15%;border:2px solid white;border-radius:16px;box-shadow:0 3px 9px #273a3155}.city-player span{font-size:13px}.city-traffic,.city-walker{position:absolute;z-index:2;pointer-events:none;font-size:18px;filter:drop-shadow(0 2px 2px #3046)}.traffic-one{left:23%;top:43%;animation:city-car-a 7s linear infinite alternate}.traffic-two{left:73%;top:51%;animation:city-car-b 8s linear infinite alternate}.city-walker{left:46%;top:67%;animation:city-walk 1s ease-in-out infinite alternate}.city-night:after{content:'✦　　✧　　✦';position:absolute;left:7%;top:4%;color:#fff3bd;letter-spacing:16px;pointer-events:none;z-index:2}.city-night{filter:saturate(.83) brightness(.82)}.extra-feedback{margin:0;padding:8px 10px;min-height:35px;background:#f1f2e7;border-radius:11px;font-size:10px;line-height:1.5;color:#637158}.city-actions{display:grid;grid-template-columns:1.15fr .85fr;gap:8px;flex:0 0 auto}.city-errands,.city-ride{display:flex;align-content:flex-start;align-items:flex-start;flex-wrap:wrap;gap:5px;padding:9px;border-radius:14px;background:#f3f1e5}.city-errands>b,.city-ride>b{width:100%;font-size:10px}.city-errands p{margin:0;width:100%;font-size:9px;line-height:1.55;color:#78816f}.city-errands button{width:100%;padding:8px;font-size:9px}.city-ride button{width:100%;padding:6px;font-size:9px}.city-ride button small{display:block;font-size:7px;opacity:.72}.city-ride button.active{background:#537862;color:#fff}.city-shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.city-shortcuts button{padding:8px 3px;font-size:8px}.city-shortcuts button:disabled{opacity:.42}.city-note{font-size:8px;color:#8a8d79;text-align:center}.tycoon-scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;flex:0 0 auto}.tycoon-player{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;background:#f2f0e5;border:1px solid transparent;border-radius:11px}.tycoon-player.turn{background:#e3efda;border-color:#a7c393}.tycoon-player.out{opacity:.4}.tycoon-player>span{font-size:17px}.tycoon-player b{font-size:8px}.tycoon-player small{font-size:7px;color:#817e6d;white-space:nowrap}.tycoon-board{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(49px,1fr));gap:4px;flex:1 0 265px;min-height:265px;padding:4px;border-radius:17px;background:#dce7d3;isolation:isolate}.board-cell{position:relative;width:100%;height:100%;min-width:0;min-height:0;padding:4px 2px!important;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;border-radius:9px!important;background:#fbf8ed!important;border:1px solid #e2dfce!important;color:#52624e!important;text-align:center;z-index:1}.board-cell.property{border-top:4px solid #9dbb81!important}.board-cell.chance{background:#f8edcf!important}.board-cell.tax{background:#f5e0db!important}.board-cell.transit{background:#ddebf0!important}.board-cell b{font-size:7px;line-height:1.15}.board-cell small,.board-cell em{font-size:6px;color:#838572;font-style:normal}.board-cell.inspected{outline:2px solid #ca9c67;z-index:3}.board-cell.owner-0{background:#e8f0db!important}.board-cell.owner-1{background:#e7e4f1!important}.board-cell.owner-2{background:#f5e6dd!important}.board-cell.owner-3{background:#e1edf0!important}.board-pawns{display:flex;gap:1px;min-height:12px}.pawn{width:12px;height:12px;border-radius:50%;display:grid;place-items:center;font-size:6px;font-style:normal;color:white;background:#598765;border:1px solid #fff;box-shadow:0 1px 3px #3335}.pawn-1{background:#8575ab}.pawn-2{background:#c17859}.pawn-3{background:#6194a1}.board-center{grid-column:2/5;grid-row:2/5;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;overflow:hidden}.board-center img{width:64px;height:78px;object-fit:cover;object-position:50% 14%;border-radius:30px 30px 16px 16px;box-shadow:0 4px 14px #4b514229}.board-center small{font-size:7px;letter-spacing:1.3px;color:#879078;margin-top:4px}.board-center b{font-size:10px;color:#53674e}.board-center .dice-face{font-size:18px}.board-center p{font-size:8px;line-height:1.4;color:#7a806e;margin:3px}.tycoon-property{display:flex;align-items:center;gap:5px;padding:8px;background:#f3f1e6;border-radius:12px;flex:0 0 auto}.tycoon-property>div{flex:1;min-width:0}.tycoon-property b,.tycoon-property small{display:block}.tycoon-property b{font-size:10px}.tycoon-property small{font-size:8px;line-height:1.4;color:#808472}.tycoon-property button{padding:7px 6px;font-size:8px;white-space:nowrap}.tycoon-property button:disabled{opacity:.4}.tycoon-turn{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;padding:8px;background:#f3f1e6;border-radius:12px;flex:0 0 auto}.tycoon-turn p{width:100%;margin:0;font-size:10px;text-align:center}.tycoon-turn button{flex:1;min-width:35%;padding:9px 5px;background:#547b64!important;color:#fff!important}.tycoon-turn button:disabled{opacity:.42}.tycoon-turn span{width:100%;font-size:8px;color:#817d6c;text-align:center}.tycoon-log{display:flex;flex-direction:column;gap:2px;flex:0 0 auto}.tycoon-log p{margin:0;font-size:8px;line-height:1.4;color:#8d8c7a}.tycoon-log p.latest{color:#536b4f;font-weight:650}@keyframes city-car-a{to{transform:translateX(70px)}}@keyframes city-car-b{to{transform:translateX(-65px)}}@keyframes city-walk{to{transform:translate(8px,-5px)}}
+@media(max-width:430px){.world-mode-tabs{gap:4px;padding-bottom:6px}.world-mode-tabs button{font-size:9px;padding:8px 2px}.world-extra{gap:6px;padding:8px}.extra-head b{font-size:13px}.city-map{flex-basis:250px;min-height:250px}.city-stop{min-width:63px;padding:6px 3px!important}.city-stop i{font-size:16px}.city-stop b{font-size:8px}.city-actions{grid-template-columns:1fr 1fr}.city-ride button{padding:5px 2px}.city-errands,.city-ride{padding:7px;gap:4px}.city-shortcuts{grid-template-columns:repeat(2,1fr)}.tycoon-board{flex-basis:240px;min-height:240px;gap:3px;padding:3px}.board-cell b{font-size:6px}.board-center img{width:49px;height:60px}.tycoon-player b{font-size:7px}.tycoon-player small{font-size:6px}}
+@media(max-height:700px){.world-extra{gap:5px}.city-map{flex-basis:205px;min-height:205px}.tycoon-board{flex-basis:210px;min-height:210px}.board-center img{width:42px;height:51px}.tycoon-turn{padding:5px}.city-ride,.city-errands{padding:6px}}
+.city-stop:active{transform:translate(-50%,-50%) scale(.96)!important}.board-cell:active{transform:scale(.97)!important}.world-extra button:focus-visible,.world-mode-tabs button:focus-visible{outline:2px solid #d39d65;outline-offset:2px}
+#world-panel [hidden]{display:none!important}
 </style></head><body>
 <main class="app live" id="app">
 <header><div class="brand"><span class="brand-logo" aria-hidden="true">✿</span><div><b>可儿肥猪</b><small><i></i> 在你身边</small></div></div><button id="wallet" class="wallet" aria-label="打开任务，查看星币">✦ <span id="coins">30</span></button><button id="sound" aria-pressed="true" class="round" aria-label="关闭音效" title="音效">♫</button><button id="settings" class="round" aria-label="打开设置" title="设置">⚙</button></header>
@@ -741,13 +746,13 @@ apply();})();
 const app=document.getElementById('app'),stage=document.getElementById('stage');
 const places=[['home','我的小屋','🏠','窝在窗边的小家'],['park','樱花公园','🌳','有树荫和小池塘的公园'],['cafe','街角咖啡店','☕','会飘出烤面包香味的店'],['beach','贝壳海滩','🌊','潮水带来闪亮的贝壳']];
 const petDefs={dog:{id:'dog',name:'豆豆',kind:'dog',emoji:'🐕',mood:76,hunger:84,clean:78,bond:18,adopted:false,lastWalk:0},cat:{id:'cat',name:'团团',kind:'cat',emoji:'🐈',mood:71,hunger:79,clean:86,bond:12,adopted:false,lastWalk:0}};
-const defaults={place:'home',mode:'full',pet:'dog',walks:0,visits:0,coins:18,plant:0,shells:0,flowers:0,tea:0,energy:85,night:false,decor:false,journal:[],pets:structuredClone(petDefs),city:{vehicle:'walk',rep:0,completed:0,route:'home'},tycoon:{turn:0,positions:[0,0,0,0],cash:[36,36,36,36],owned:{},houses:{},round:1}};
+const defaults={place:'home',mode:'full',pet:'dog',walks:0,visits:0,coins:18,plant:0,shells:0,flowers:0,tea:0,energy:85,night:false,decor:false,journal:[],pets:structuredClone(petDefs),city:{vehicle:'walk',rep:0,completed:0,route:'home',jobTarget:'park'},tycoon:{turn:0,positions:[0,0,0,0],cash:[36,36,36,36],owned:{},houses:{},round:1,pendingProperty:null}};
 let data=structuredClone(defaults),panel=null,scene=null,walkTimer=0,clockTimer=0,walking=false,walkStarted=0,eventCount=0,notice='',busy=false;
 try{const old=JSON.parse(localStorage.getItem('buddy-cozy-world-v8')||'{}');data={...defaults,...old,pets:{dog:{...petDefs.dog,...old.pets?.dog},cat:{...petDefs.cat,...old.pets?.cat}},city:{...defaults.city,...old.city},tycoon:{...defaults.tycoon,...old.tycoon,positions:old.tycoon?.positions||defaults.tycoon.positions,cash:old.tycoon?.cash||defaults.tycoon.cash,owned:old.tycoon?.owned||{},houses:old.tycoon?.houses||{}},journal:Array.isArray(old.journal)?old.journal.slice(-24):[]}}catch{}
 if(!places.some(p=>p[0]===data.place))data.place='home';if(!data.pets[data.pet])data.pet='dog';data.mode=data.mode==='near'?'near':'full';
 data.tycoon.cash[0]=data.coins;
 for(const key of ['coins','plant','shells','flowers','tea','energy','walks','visits'])data[key]=Math.max(0,Math.min(key==='plant'||key==='energy'?100:99999,Number(data[key])||0));
-const save=()=>{try{localStorage.setItem('buddy-cozy-world-v8',JSON.stringify(data))}catch{}};
+const save=()=>{if(data.tycoon)data.tycoon.cash[0]=data.coins;try{localStorage.setItem('buddy-cozy-world-v8',JSON.stringify(data))}catch{}};
 const pet=()=>data.pets[data.pet], placeName=()=>places.find(p=>p[0]===data.place)[1];
 function note(text){data.journal.push({text,time:new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'})});data.journal=data.journal.slice(-24);save()}
 function say(text){notice=text;if(panel)panel.querySelector('.world-bubble').textContent=text}
@@ -765,7 +770,7 @@ function landscape(id){
 const activityDefs={home:[['water','🪴','浇花'],['tea','🫖','泡茶休息'],['decor','🛋️','布置小屋']],park:[['fetch','🎾','陪宠物追球'],['flower','🌼','采一朵小花'],['neighbor','👋','和邻居聊天']],cafe:[['snack','🥐','买点心 · 3✦'],['serve','☕','帮忙送餐 · +4✦'],['chat','💬','窗边聊聊天']],beach:[['shell','🐚','赶海捡贝壳'],['splash','💦','一起踩浪花'],['craft','🎁','贝壳礼物 · 5枚']]};
 function template(){
  panel=document.createElement('section');panel.id='world-panel';panel.hidden=true;panel.setAttribute('aria-label','虚拟生活世界');
- panel.innerHTML='<header><div class="world-title"><small>KEER · LITTLE LIFE</small><b>可儿的生活街区</b></div><button class="world-close" aria-label="退出世界">×</button></header><div class="world-info"><span class="world-clock"></span><button data-life="night" aria-label="切换白天与夜晚">☀ 白天</button><span class="world-balance"></span></div><nav class="world-tabs" aria-label="生活地点"></nav><div class="world-scene"><div class="world-scenery"></div><div class="world-decor"></div><svg class="world-leash" viewBox="0 0 600 600" preserveAspectRatio="none" hidden aria-hidden="true"><path d="M380 415Q350 530 125 500"/></svg><div class="world-actors"></div><div class="world-bubble" role="status"></div><div class="world-scene-tools"><button data-world-view="near">近景</button><button data-world-view="full">全景</button><button data-world-dress>👗 换装</button><button data-world-photo>📷 合照</button><button data-extra-mode="city">🗺️ 城市</button><button data-extra-mode="tycoon">🎲 大富豪</button></div><span class="world-walk-status" hidden>散步中 · 等待街区小惊喜</span></div><div class="world-life-actions"></div><div class="world-inventory"></div><div class="world-animals"><button data-adopt="dog">🐕 领养豆豆</button><button data-adopt="cat">🐈 领养团团</button></div><div class="world-card"><span class="world-pet-face">🐕</span><div class="world-pet-stats"><b></b><small></small><div class="world-meter"><i></i></div></div><div class="world-actions"><button data-pet-action="pat">摸摸</button><button data-pet-action="treat">喂食</button><button data-pet-action="walk">遛一遛</button></div></div><p class="world-journal"></p><section class="world-extra" hidden></section>';
+ panel.innerHTML='<header><div class="world-title"><small>KEER · LITTLE LIFE</small><b>可儿的生活街区</b></div><button class="world-close" aria-label="退出世界">×</button></header><div class="world-info"><span class="world-clock"></span><button data-life="night" aria-label="切换白天与夜晚">☀ 白天</button><span class="world-balance"></span></div><nav class="world-mode-tabs" aria-label="世界玩法"><button data-extra-mode="life" class="selected">🌿 生活</button><button data-extra-mode="city">🗺️ 城市</button><button data-extra-mode="tycoon">🎲 大富豪</button></nav><nav class="world-tabs" aria-label="生活地点"></nav><div class="world-scene"><div class="world-scenery"></div><div class="world-decor"></div><svg class="world-leash" viewBox="0 0 600 600" preserveAspectRatio="none" hidden aria-hidden="true"><path d="M380 415Q350 530 125 500"/></svg><div class="world-actors"></div><div class="world-bubble" role="status"></div><div class="world-scene-tools"><button data-world-view="near">近景</button><button data-world-view="full">全景</button><button data-world-dress>👗 换装</button><button data-world-photo>📷 合照</button></div><span class="world-walk-status" hidden>散步中 · 等待街区小惊喜</span></div><div class="world-life-actions"></div><div class="world-inventory"></div><div class="world-animals"><button data-adopt="dog">🐕 领养豆豆</button><button data-adopt="cat">🐈 领养团团</button></div><div class="world-card"><span class="world-pet-face">🐕</span><div class="world-pet-stats"><b></b><small></small><div class="world-meter"><i></i></div></div><div class="world-actions"><button data-pet-action="pat">摸摸</button><button data-pet-action="treat">喂食</button><button data-pet-action="walk">遛一遛</button></div></div><p class="world-journal"></p><section class="world-extra" hidden></section>';
  stage.append(panel);scene=panel.querySelector('.world-scene');
  places.forEach(([id,name,emoji])=>{const b=document.createElement('button');b.dataset.place=id;b.textContent=emoji+' '+name;panel.querySelector('.world-tabs').append(b)});
  panel.addEventListener('click',e=>{
@@ -780,7 +785,7 @@ function template(){
   if(b.dataset.life)activity(b.dataset.life);
   if(b.dataset.extraMode)openExtra(b.dataset.extraMode);
   if(b.dataset.cityAction)cityAction(b.dataset.cityAction,b.dataset.route||'');
-  if(b.dataset.tycoonAction)tycoonAction(b.dataset.tycoonAction);
+  if(b.dataset.tycoonAction)tycoonAction(b.dataset.tycoonAction,b.dataset.route||'');
   if(b.dataset.petSvg){data.pet=b.dataset.petSvg;action('pat')}
   if(b.hasAttribute('data-world-find')){data.coins+=2;data.shells+=data.place==='beach'?1:0;b.remove();note('散步时发现了小宝藏，得到 2 枚生活币。');say('谢谢大哥陪我们慢慢逛，真的找到宝藏啦！');render();thanks('gift')}
  });
@@ -809,7 +814,7 @@ function render(){
  panel.querySelector('[data-life="night"]').textContent=data.night?'☾ 夜晚':'☀ 白天';
  panel.querySelector('.world-bubble').textContent=notice||places.find(x=>x[0]===data.place)[3]+'。今天想做点什么？';
  const actions=panel.querySelector('.world-life-actions');if(actions.dataset.place!==data.place){actions.replaceChildren();for(const [id,icon,name] of activityDefs[data.place]){const b=document.createElement('button');b.dataset.life=id;b.innerHTML='<span>'+icon+'</span>'+name;actions.append(b)}actions.dataset.place=data.place}
- const extra=panel.querySelector('.world-extra');if(!extra.hidden)renderExtra();
+ updateWallet();const extra=panel.querySelector('.world-extra');if(!extra.hidden)renderExtra();
  panel.querySelector('.world-inventory').textContent='🐚 '+data.shells+' 贝壳　🌼 '+data.flowers+' 花朵　🪴 '+data.plant+'%　⚡ '+data.energy;
  panel.querySelectorAll('[data-adopt]').forEach(b=>{const x=data.pets[b.dataset.adopt];b.textContent=x.emoji+' '+(x.adopted?x.name+' · 陪伴中':'领养'+x.name);b.classList.toggle('selected',data.pet===x.kind&&x.adopted)});
  panel.querySelector('.world-pet-face').textContent=p.emoji;panel.querySelector('.world-pet-stats b').textContent=p.adopted?p.name+' · '+(walking?'散步中':'在你身边'):'领养一位小伙伴';
@@ -817,23 +822,236 @@ function render(){
  panel.querySelectorAll('[data-pet-action]').forEach(b=>b.disabled=!p.adopted);panel.querySelector('[data-pet-action="walk"]').textContent=walking?'结束散步':'遛一遛';panel.querySelector('[data-pet-action="walk"]').classList.toggle('walking',walking);
  const last=data.journal.at(-1);panel.querySelector('.world-journal').textContent=last?last.time+' · '+last.text:'一段小小的生活，从今天开始。';refreshAvatar();save();
 }
-const cityStops=[['home','可儿小屋','🏠'],['park','樱花公园','🌳'],['cafe','街角咖啡','☕'],['plaza','中央广场','🏙️'],['beach','海湾码头','🌊']];
-const board=[['起点','start',0],['樱花公寓','property',8],['咖啡小铺','property',10],['幸运事件','chance',0],['宠物公园','property',12],['休息站','rest',0],['海湾民宿','property',14],['城市税','tax',6],['中央广场','property',16],['街机厅','property',18],['惊喜事件','chance',0],['花园洋房','property',20],['地铁站','transit',0],['海景别墅','property',24],['音乐广场','property',22],['回家休息','rest',0]];
-const tycoonNames=['你','小悠','阿乐','米米'];
-function openExtra(mode){const el=panel.querySelector('.world-extra');el.hidden=false;el.dataset.mode=mode;panel.querySelector('.world-scene').hidden=true;panel.querySelector('.world-life-actions').hidden=true;panel.querySelector('.world-inventory').hidden=true;panel.querySelector('.world-animals').hidden=true;panel.querySelector('.world-card').hidden=true;panel.querySelector('.world-journal').hidden=true;renderExtra()}
-function closeExtra(){const el=panel.querySelector('.world-extra');el.hidden=true;panel.querySelector('.world-scene').hidden=false;panel.querySelector('.world-life-actions').hidden=false;panel.querySelector('.world-inventory').hidden=false;panel.querySelector('.world-animals').hidden=false;panel.querySelector('.world-card').hidden=false;panel.querySelector('.world-journal').hidden=false;render()}
-function renderExtra(){const el=panel.querySelector('.world-extra');if(el.hidden)return;if(el.dataset.mode==='city'){const c=data.city;el.innerHTML='<div class="extra-head"><button data-city-action="back">← 街区</button><div><b>可儿的城市日常</b><small>接委托、探索街区，慢慢攒下自己的生活</small></div><span>声望 '+c.rep+' · 完成 '+c.completed+' 单</span></div><div class="city-map">'+cityStops.map(([id,name,emoji],i)=>'<button class="city-stop '+(c.route===id?'here':'')+'" data-city-action="travel" data-route="'+id+'" style="--x:'+[16,38,66,84,52][i]+'%;--y:'+[72,34,68,30,15][i]+'%"><i>'+emoji+'</i><b>'+name+'</b><small>'+(c.route===id?'你在这里':cityDistance(c.route,id)+' 分钟')+'</small></button>').join('')+'<span class="city-road road-a"></span><span class="city-road road-b"></span><span class="city-road road-c"></span></div><div class="city-actions"><div class="city-ride"><b>🚲 出行方式</b>'+[['walk','步行','免费'],['bike','单车','✦ 12'],['scooter','电动车','✦ 35'],['car','小汽车','✦ 80']].map(([id,n,cost])=>'<button data-city-action="vehicle" data-route="'+id+'" class="'+(c.vehicle===id?'active':'')+'">'+n+' <small>'+cost+'</small></button>').join('')+'</div><div class="city-errands"><b>📦 街区委托</b><p>邻居的花束要送去'+(c.route==='cafe'?'樱花公园':c.route==='park'?'中央广场':'街角咖啡')+'，路上注意看路哦。</p><button data-city-action="errand">接单送花 · +8✦</button><button data-city-action="explore">自由探索 · 找惊喜</button></div></div>'}else{const t=data.tycoon;const active=t.turn===0;el.innerHTML='<div class="extra-head"><button data-tycoon-action="back">← 街区</button><div><b>可儿的大富豪街区</b><small>掷骰走棋、买下地段、升级物业；踩到别人的地要付租金</small></div><span>第 '+t.round+' 轮</span></div><div class="tycoon-scores">'+tycoonNames.map((n,i)=>'<span class="'+(t.turn===i?'turn':'')+'"><i>'+['👩🏻','🐱','🐶','🦊'][i]+'</i><b>'+n+'</b><small>现金 ✦ '+t.cash[i]+'</small></span>').join('')+'</div><div class="tycoon-board">'+board.map((s,i)=>{const owner=t.owned[i],pos=t.positions.indexOf(i);return '<div class="board-cell '+s[1]+' '+(pos>=0?'occupied':'')+'" data-cell="'+i+'"><small>'+String(i+1).padStart(2,'0')+'</small><b>'+s[0]+'</b>'+(s[1]==='property'?'<em>✦ '+s[2]+' · 租 '+rentAt(i)+'</em>':'<em>'+({start:'经过 +4',chance:'抽一张',tax:'税费 ✦6',rest:'休息一下',transit:'换乘站'}[s[1]])+'</em>')+'<span>'+(owner!==undefined?tycoonNames[owner]+' 的地'+(t.houses[i]?' · '+('🏠'.repeat(t.houses[i])):''):pos>=0?'📍':'')+'</span></div>'}).join('')+'</div><div class="tycoon-turn"><p>'+(active?'轮到你了。掷骰开始行动。':tycoonNames[t.turn]+' 正在行动…')+'</p><button data-tycoon-action="roll" '+(!active?'disabled':'')+'>🎲 掷骰</button><button data-tycoon-action="build" '+(!active?'disabled':'')+'>🏠 升级脚下地段 · '+upgradeCost(t.positions[0])+'✦</button><span>你的余额 '+t.cash[0]+' · 生活币 '+data.coins+'</span></div>'}}
-function cityDistance(a,b){const i=cityStops.findIndex(x=>x[0]===a),j=cityStops.findIndex(x=>x[0]===b);return Math.max(2,Math.abs(i-j)*4)}
-function cityAction(type,route){const c=data.city;if(type==='back'){closeExtra();return}if(type==='travel'){if(!cityStops.some(x=>x[0]===route))return;const mins=Math.max(1,Math.ceil(cityDistance(c.route,route)/(c.vehicle==='car'?4:c.vehicle==='scooter'?3:c.vehicle==='bike'?2:1)));c.route=route;data.place=route==='plaza'?'park':route==='home'?'home':route;data.energy=Math.max(0,data.energy-(c.vehicle==='walk'?4:2));notice='抵达'+cityStops.find(x=>x[0]===route)[1]+'，路上用了 '+mins+' 分钟。';note(notice);renderExtra();render();return}if(type==='vehicle'){const cost={walk:0,bike:12,scooter:35,car:80}[route];if(c.vehicle===route){addToast('已经是当前出行方式');return}if(data.coins<cost){addToast('生活币还差 '+(cost-data.coins)+' 枚');return}data.coins-=cost;c.vehicle=route;notice='买好了'+({walk:'步行鞋',bike:'城市单车',scooter:'电动滑板车',car:'小汽车'}[route])+'！';note(notice);renderExtra();render();return}if(type==='errand'){if(data.energy<10){addToast('先回小屋休息恢复体力');return}data.energy-=10;data.coins+=8;c.rep+=2;c.completed++;notice='花束准时送到，街坊给了 8 枚生活币和 2 点声望。';note(notice);thanks('game');renderExtra();render();return}if(type==='explore'){const prize=3+Math.floor(Math.random()*5);data.coins+=prize;c.rep++;notice=['街角乐手送你一张贴纸，你收获 '+prize+' 枚生活币。','发现一处隐藏小花园，邻居奖励 '+prize+' 枚生活币。','可儿拍下城市涂鸦，街区声望 +1，获得 '+prize+' 枚生活币。'][Math.floor(Math.random()*3)];note(notice);renderExtra();render();thanks('gift')}}
-function rentAt(index){const owner=data.tycoon.owned[index];return Math.max(2,Math.floor(board[index][2]*.35)+((owner!==undefined?data.tycoon.houses[index]||0:0)*3))}
-function upgradeCost(index){return board[index]?.[1]==='property'?Math.max(5,Math.floor(board[index][2]*.7)):0}
-function tycoonAction(type){const t=data.tycoon;if(type==='back'){closeExtra();return}if(type==='build'){const i=t.positions[0],cost=upgradeCost(i);if(t.owned[i]!==0){addToast('先买下自己的地段才能升级');return}if(t.houses[i]>=3){addToast('这块地已经升到最高级');return}if(t.cash[0]<cost||data.coins<cost){addToast('现金或生活币不足，先接城市委托');return}t.cash[0]-=cost;data.coins-=cost;t.houses[i]=(t.houses[i]||0)+1;notice='物业升级成功，之后踩中这里会收取更高租金。';renderExtra();render();return}if(type!=='roll'||t.turn!==0)return;const dice=1+Math.floor(Math.random()*6)+Math.floor(Math.random()*6);moveTycoon(0,dice);for(let i=1;i<4;i++){const d=1+Math.floor(Math.random()*6)+Math.floor(Math.random()*6);moveTycoon(i,d)}t.round++;t.turn=0;notice='这一轮走完了。看看谁的地段开始带来收入！';renderExtra();render()}
-function moveTycoon(player,steps){const t=data.tycoon,old=t.positions[player],next=(old+steps)%board.length;if(old+steps>=board.length){t.cash[player]+=4;if(player===0)data.coins+=4}t.positions[player]=next;const space=board[next],owner=t.owned[next];if(space[1]==='property'){if(owner===undefined&&t.cash[player]>=space[2]){if(player===0){t.cash[0]-=space[2];data.coins=Math.max(0,data.coins-space[2]);t.owned[next]=0;notice='掷出 '+steps+' 点，买下'+space[0]+'！'}else if(t.cash[player]-space[2]>=8){t.cash[player]-=space[2];t.owned[next]=player}}else if(owner!==undefined&&owner!==player){const rent=rentAt(next);t.cash[player]=Math.max(0,t.cash[player]-rent);t.cash[owner]+=rent;if(player===0)data.coins=Math.max(0,data.coins-rent);if(owner===0)data.coins+=rent;if(player===0)notice='踩到'+tycoonNames[owner]+'的'+space[0]+'，支付租金 '+rent+'。'}}else if(space[1]==='chance'){const delta=[-4,4,6,-2][Math.floor(Math.random()*4)];t.cash[player]=Math.max(0,t.cash[player]+delta);if(player===0)data.coins=Math.max(0,data.coins+delta);if(player===0)notice=delta>=0?'幸运卡：得到 '+delta+' 枚生活币！':'城市维修：支付 '+Math.abs(delta)+' 枚生活币。'}else if(space[1]==='tax'){t.cash[player]=Math.max(0,t.cash[player]-space[2]);if(player===0)data.coins=Math.max(0,data.coins-space[2])}else if(space[1]==='rest'&&player===0){data.energy=Math.min(100,data.energy+5)}}
+// City and property sessions share the life-world wallet and wardrobe.
+const cityStops=[['home','可儿小屋','🏠',16,72],['park','樱花公园','🌳',35,29],['cafe','街角咖啡','☕',66,72],['plaza','中央广场','🏙️',84,30],['beach','海湾码头','🌊',52,12]];
+const vehicles={walk:{name:'步行',icon:'🚶🏻‍♀️',price:0,speed:1},bike:{name:'单车',icon:'🚲',price:12,speed:2},scooter:{name:'电动车',icon:'🛵',price:35,speed:3},car:{name:'小汽车',icon:'🚗',price:80,speed:4}};
+const board=[['起点','start',0],['樱花公寓','property',8],['咖啡小铺','property',10],['幸运邮局','chance',0],['宠物公园','property',12],['休息站','rest',0],['海湾民宿','property',14],['城市税','tax',6],['中央商铺','property',16],['街机厅','property',18],['惊喜广场','chance',0],['花园洋房','property',20],['地铁站','transit',0],['海景别墅','property',24],['音乐小馆','property',22],['回家休息','rest',0]];
+const tycoonNames=['可儿 · 你','小悠','阿乐','米米'];
+const boardCoords=[[1,1],[1,2],[1,3],[1,4],[1,5],[2,5],[3,5],[4,5],[5,5],[5,4],[5,3],[5,2],[5,1],[4,1],[3,1],[2,1]];
+let extraMode='life',extraEpoch=0,cityMoving=false,tycoonRunning=false,selectedTile=null;
+function int(value,min,max,fallback=0){const n=Number(value);return Number.isFinite(n)?Math.max(min,Math.min(max,Math.floor(n))):fallback}
+function cleanExtras(){
+ const c=data.city,t=data.tycoon;
+ c.route=cityStops.some(x=>x[0]===c.route)?c.route:data.place;
+ c.vehicle=vehicles[c.vehicle]?c.vehicle:'walk';
+ c.owned=Array.from(new Set(['walk',c.vehicle,...(Array.isArray(c.owned)?c.owned:[])])).filter(x=>vehicles[x]);
+ c.rep=int(c.rep,0,99999);c.completed=int(c.completed,0,99999);c.explored=int(c.explored,0,99999);
+ c.minutes=int(c.minutes,0,9999999,480);c.collectedDay=int(c.collectedDay,-1,99999,-1);
+ if(!c.job||!cityStops.some(x=>x[0]===c.job.target)||typeof c.job.label!=='string')c.job=null;
+ else c.job={target:c.job.target,label:c.job.label.slice(0,16),reward:int(c.job.reward,6,16,8)};
+ c.contacts=c.contacts&&typeof c.contacts==='object'?c.contacts:{};
+ t.positions=Array.from({length:4},(_,i)=>int(t.positions?.[i],0,15));
+ t.cash=Array.from({length:4},(_,i)=>i===0?data.coins:int(t.cash?.[i],0,99999,45));
+ t.eliminated=Array.from({length:4},(_,i)=>Boolean(t.eliminated?.[i]));
+ t.round=int(t.round,1,20,1);t.turn=int(t.turn,0,4);t.dice=int(t.dice,0,12);
+ t.owned=Object.fromEntries(Object.entries(t.owned||{}).filter(([i,v])=>board[i]?.[1]==='property'&&Number.isInteger(v)&&v>=0&&v<4&&!t.eliminated[v]));
+ t.houses=Object.fromEntries(Object.keys(t.owned).map(i=>[i,int(t.houses?.[i],0,3)]));
+ t.pendingProperty=Number.isInteger(t.pendingProperty)&&board[t.pendingProperty]?.[1]==='property'&&t.owned[t.pendingProperty]===undefined?t.pendingProperty:null;
+ t.phase=['ready','purchase','ai','over'].includes(t.phase)?t.phase:'ready';
+ if(t.phase==='purchase'&&t.pendingProperty===null)t.phase='ready';
+ if(t.pendingProperty!==null)t.phase='purchase';
+ t.log=Array.isArray(t.log)?t.log.filter(x=>typeof x==='string').slice(-8):['欢迎来到大富豪街区！生活币就是你的现金，先买下第一块地吧。'];
+}
+function escapeUI(text){return String(text).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
+function stopName(id){return cityStops.find(x=>x[0]===id)?.[1]||'可儿小屋'}
+function cityTime(){const n=data.city.minutes;return '第 '+(Math.floor(n/1440)+1)+' 天 · '+String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function tickCity(mins){data.city.minutes+=mins;const hour=Math.floor(data.city.minutes/60)%24;data.night=hour<6||hour>=18}
+function updateWallet(){data.tycoon.cash[0]=data.coins}
+function extraFeedback(text){notice=text;note(text);const el=panel.querySelector('.extra-feedback');if(el)el.textContent=text}
+function extraPause(ms,epoch){return new Promise(resolve=>setTimeout(()=>resolve(extraEpoch===epoch),matchMedia('(prefers-reduced-motion: reduce)').matches?10:ms))}
+function stopExtraAnimation(){extraEpoch++;cityMoving=false;tycoonRunning=false}
+function openExtra(mode){
+ if(!['life','city','tycoon'].includes(mode))return;
+ stopWalk();stopExtraAnimation();extraMode=mode;
+ const extra=panel.querySelector('.world-extra');extra.hidden=mode==='life';extra.dataset.mode=mode;
+ panel.dataset.extraMode=mode;
+ panel.querySelectorAll('.world-tabs,.world-scene,.world-life-actions,.world-inventory,.world-animals,.world-card,.world-journal').forEach(x=>x.hidden=mode!=='life');
+ panel.querySelectorAll('[data-extra-mode]').forEach(x=>{x.classList.toggle('selected',x.dataset.extraMode===mode);x.setAttribute('aria-pressed',String(x.dataset.extraMode===mode))});
+ updateWallet();render();
+ if(mode==='tycoon'&&data.tycoon.phase==='ai')runOpponents();
+}
+function closeExtra(){openExtra('life')}
+function extraHeader(title,subtitle){return '<div class="extra-head"><div><span class="extra-eyebrow">KEER · CITY STORIES</span><b>'+title+'</b><small>'+subtitle+'</small></div><button data-city-action="back" aria-label="返回生活街区">↗ 回到人物</button></div>'}
+function renderExtra(){
+ const el=panel.querySelector('.world-extra');if(el.hidden)return;updateWallet();
+ el.innerHTML=extraMode==='city'?renderCity():renderTycoon();
+}
+function cityDistance(a,b){if(a===b)return 0;const p=cityStops.find(x=>x[0]===a)||cityStops[0],q=cityStops.find(x=>x[0]===b)||cityStops[0];return Math.max(3,Math.ceil(Math.hypot(p[3]-q[3],p[4]-q[4])/5/vehicles[data.city.vehicle].speed))}
+function cityMapSVG(){return '<svg class="city-ground" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bay" x2="1" y2="1"><stop stop-color="#79b7b5"/><stop offset="1" stop-color="#bedbd1"/></linearGradient></defs><rect width="600" height="420" rx="24" fill="#dce3c8"/><path d="M0 0H600V58Q490 42 434 72T258 69 0 94Z" fill="url(#bay)"/><path d="M0 91Q112 59 253 76T600 57" fill="none" stroke="#e9f1d9" stroke-width="5"/><g fill="#afc59b"><rect x="25" y="129" width="118" height="83" rx="25"/><rect x="278" y="265" width="80" height="93" rx="17"/><rect x="435" y="307" width="132" height="83" rx="25"/></g><g fill="none" stroke="#f9f3df" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"><path d="M96 303 200 218 210 122M200 218 300 210 396 302M300 210 430 210 504 126M300 210 312 72"/></g><g fill="none" stroke="#c9bea4" stroke-width="1.5" stroke-dasharray="7 10"><path d="M96 303 200 218 210 122M200 218 300 210 396 302M300 210 430 210 504 126M300 210 312 72"/></g><g fill="#b8ad96" opacity=".7"><rect x="380" y="95" width="38" height="55" rx="6"/><rect x="441" y="242" width="53" height="30" rx="6"/><rect x="72" y="234" width="42" height="25" rx="5"/><rect x="215" y="310" width="36" height="58" rx="7"/></g><g fill="#82aa7d"><circle cx="54" cy="165" r="13"/><circle cx="114" cy="161" r="15"/><circle cx="286" cy="308" r="14"/><circle cx="530" cy="350" r="18"/><circle cx="561" cy="313" r="12"/><circle cx="141" cy="367" r="15"/></g><path d="M356 270h20m-20 5h20m-20 5h20" stroke="#ffffff" stroke-width="3"/><circle cx="300" cy="210" r="19" fill="#c0cdb1" stroke="#fdf8e5" stroke-width="6"/></svg>'}
+function renderCity(){
+ const c=data.city,day=Math.floor(c.minutes/1440),stop=cityStops.find(x=>x[0]===c.route)||cityStops[0],v=vehicles[c.vehicle];
+ const job=c.job,offer=cityStops[(cityStops.findIndex(x=>x[0]===c.route)+1+c.completed%3)%cityStops.length];
+ const ownedCount=Object.values(data.tycoon.owned).filter(x=>x===0).length;
+ return extraHeader('可儿的城市日常','点地图出发 · 送货交友 · 攒下自己的小生活')+
+ '<div class="city-meta"><span>'+cityTime()+'</span><span>'+(data.night?'☾ 灯火初上':'☀ 晴朗微风')+'</span><span>⚡ '+data.energy+' · 声望 '+c.rep+'</span></div>'+
+ '<div class="city-map '+(data.night?'city-night':'')+'">'+cityMapSVG()+
+ '<span class="city-traffic traffic-one" aria-hidden="true">🚙</span><span class="city-traffic traffic-two" aria-hidden="true">🚕</span><span class="city-walker" aria-hidden="true">🚶</span>'+
+ cityStops.map(([id,name,emoji,x,y])=>'<button class="city-stop '+(c.route===id?'here':'')+' '+(job?.target===id?'delivery-target':'')+'" data-city-action="travel" data-route="'+id+'" style="--x:'+x+'%;--y:'+y+'%" '+(cityMoving?'disabled':'')+'><i>'+emoji+'</i><b>'+name+'</b><small>'+(c.route===id?'你在这里':cityDistance(c.route,id)+' 分钟')+(job?.target===id?' · 📦':'')+'</small></button>').join('')+
+ '<span class="city-player" style="left:'+stop[3]+'%;top:'+(stop[4]+12)+'%"><img src="'+document.getElementById('reference').src+'" alt="可儿"/><span>'+v.icon+(pet().adopted?pet().emoji:'')+'</span></span></div>'+
+ '<p class="extra-feedback" role="status" aria-live="polite">'+escapeUI(notice||'我把今天留给街区，去看看熟悉的邻居吧。')+'</p>'+
+ '<div class="city-actions"><div class="city-errands"><b>📦 '+(job?'进行中的委托':'街坊的委托')+'</b><p>'+escapeUI(job?'把'+job.label+'送到'+stopName(job.target)+'，送达 +'+job.reward+'✦。':'邻居想请你送一份'+['花束','热咖啡','宠物零食'][c.completed%3]+'到'+offer[1]+'。')+'</p><button data-city-action="'+(job?'deliver':'accept')+'" '+(cityMoving?'disabled':'')+'>'+(job?(job.target===c.route?'交付委托 · +'+job.reward+'✦':'目的地：'+stopName(job.target)):'接下委托 · 送达 +8✦')+'</button></div>'+
+ '<div class="city-ride"><b>'+v.icon+' 我的车库</b>'+Object.entries(vehicles).map(([id,x])=>'<button data-city-action="vehicle" data-route="'+id+'" class="'+(c.vehicle===id?'active':'')+'" '+(cityMoving?'disabled':'')+'>'+x.icon+' '+x.name+'<small>'+(c.owned.includes(id)?c.vehicle===id?'使用中':'切换':x.price+'✦ · 买下')+'</small></button>').join('')+'</div></div>'+
+ '<div class="city-shortcuts"><button data-city-action="explore" '+(cityMoving?'disabled':'')+'>🔎 逛逛街 · ⚡6</button><button data-city-action="rest" '+(cityMoving?'disabled':'')+'>🫖 休息 · ⚡+25</button><button data-city-action="visit" '+(cityMoving?'disabled':'')+'>👗 带人物逛这里</button><button data-city-action="rent" '+(cityMoving||!ownedCount||c.collectedDay===day?'disabled':'')+'>🏡 '+(c.collectedDay===day?'今天租金已收':'收日租 · '+ownedCount+'处物业')+'</button></div>'+
+ '<div class="city-note">'+(pet().adopted?pet().emoji+' '+pet().name+'陪你出门 · ':'')+'已送达 '+c.completed+' 单 · 城市与地产共用生活币 · 进度自动保存在本机</div>';
+}
+async function cityAction(type,route){
+ const c=data.city;if(type==='back'){closeExtra();return}if(cityMoving)return;
+ if(type==='travel'){
+  if(!cityStops.some(x=>x[0]===route)||c.route===route)return;
+  const mins=cityDistance(c.route,route),energy=c.vehicle==='walk'?4:2;
+  if(data.energy<energy){extraFeedback('走累啦，先点「休息」恢复体力再出发。');return}
+  const from=cityStops.find(x=>x[0]===c.route),to=cityStops.find(x=>x[0]===route),epoch=extraEpoch;
+  cityMoving=true;notice='乘'+vehicles[c.vehicle].name+'前往'+to[1]+'……';renderExtra();
+  const marker=panel.querySelector('.city-player'),duration=Math.min(1300,450+mins*70);
+  const anim=marker?.animate([{left:from[3]+'%',top:(from[4]+12)+'%'},{left:'50%',top:'60%'},{left:to[3]+'%',top:(to[4]+12)+'%'}],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?10:duration,easing:'ease-in-out',fill:'forwards'});
+  if(!await extraPause(duration,epoch)){anim?.cancel();return}
+  c.route=route;data.place=route==='plaza'?'park':route;data.visits++;data.energy-=energy;tickCity(mins);cityMoving=false;
+  extraFeedback('抵达'+to[1]+'。路上 '+mins+' 分钟，'+(c.job?.target===route?'委托人正等着你交货。':pet().adopted?pet().name+'好奇地看着街边。':'路边的店铺正热闹着。'));render();return;
+ }
+ if(type==='vehicle'){
+  const v=vehicles[route];if(!v)return;
+  if(!c.owned.includes(route)){if(data.coins<v.price){extraFeedback('这辆'+v.name+'需要 '+v.price+' 枚生活币，先完成几单委托吧。');return}data.coins-=v.price;c.owned.push(route)}
+  c.vehicle=route;extraFeedback('换成'+v.name+'出行，已购买的交通工具随时可以切换。');
+ }
+ if(type==='accept'){
+  if(c.job)return;const target=cityStops[(cityStops.findIndex(x=>x[0]===c.route)+1+c.completed%3)%cityStops.length];
+  c.job={target:target[0],label:['花束','热咖啡','宠物零食'][c.completed%3],reward:8};extraFeedback('接到委托！把'+c.job.label+'带到'+target[1]+'，到了再交付。');
+ }
+ if(type==='deliver'){
+  if(!c.job)return;if(c.route!==c.job.target){extraFeedback('先点地图，前往'+stopName(c.job.target)+'再交付。');return}
+  data.coins+=c.job.reward;c.rep+=2;c.completed++;c.contacts[c.route]=int(c.contacts[c.route],0,99)+1;
+  extraFeedback('送达'+c.job.label+'！邻居：谢谢你，可儿，下次还找你。生活币 +'+c.job.reward+'，声望 +2。');c.job=null;tickCity(10);thanks('game');
+ }
+ if(type==='explore'){
+  if(data.energy<6){extraFeedback('先休息一下，恢复体力再继续逛街。');return}
+  data.energy-=6;tickCity(20);c.explored++;c.rep++;
+  const events={home:['整理旧相册，发现小时候的照片。','阳台的小鸟来讨食，静静陪它待了一会儿。'],park:['公园的乐手邀你打拍子，送你一枚纪念徽章。','陪走丢的小狗等到主人，得到感谢的小礼物。'],cafe:['老板教你拉出一朵奶泡花，试喝了一杯拿铁。','帮邻居捡回购物袋，收下了她的谢礼。'],plaza:['街头舞者邀你一起跳舞，围观的人为你鼓掌。','参加广场寻宝，找到藏在长椅下的明信片。'],beach:['退潮后捡到一枚闪亮贝壳。','码头老人讲了一段海上的故事，送你一只纸船。']};
+  const reward=2+c.explored%4;data.coins+=reward;if(c.route==='beach')data.shells++;
+  extraFeedback(events[c.route][c.explored%2]+' 生活币 +'+reward+'，声望 +1。');thanks('gift');
+ }
+ if(type==='rest'){data.energy=Math.min(100,data.energy+25);tickCity(60);extraFeedback('找了个舒服的位置歇一会儿，体力恢复了。街区的时间也慢慢向前。')}
+ if(type==='rent'){
+  const day=Math.floor(c.minutes/1440);if(c.collectedDay===day)return;
+  const earned=Object.entries(data.tycoon.owned).filter(([,v])=>v===0).reduce((sum,[i])=>sum+2+(data.tycoon.houses[i]||0),0);
+  if(!earned)return;data.coins+=earned;c.collectedDay=day;extraFeedback('今天的物业租金到账：生活币 +'+earned+'。明天再来收取。');
+ }
+ if(type==='visit'){notice=c.route==='plaza'?'从中央广场散步来到旁边的樱花公园。':'和'+(pet().adopted?pet().name:'可儿')+'一起逛逛'+stopName(c.route)+'。';closeExtra();return}
+ updateWallet();render();
+}
+function rentAt(i){const level=data.tycoon.houses[i]||0;return Math.max(2,Math.floor(board[i][2]*.35))+level*3}
+function upgradeCost(i){return board[i]?.[1]==='property'?Math.max(5,Math.floor(board[i][2]*.7)):0}
+function propertyValue(i){return Math.floor(board[i][2]*.75)+Math.floor(upgradeCost(i)*(data.tycoon.houses[i]||0)*.7)}
+function netWorth(player){const t=data.tycoon;return t.cash[player]+Object.entries(t.owned).filter(([,p])=>p===player).reduce((sum,[i])=>sum+propertyValue(i),0)}
+function tycoonLog(text){data.tycoon.log.push(text);data.tycoon.log=data.tycoon.log.slice(-8);notice=text}
+function renderTycoon(){
+ const t=data.tycoon,pending=t.phase==='purchase',ready=t.phase==='ready'&&!tycoonRunning,over=t.phase==='over';
+ const i=selectedTile??t.positions[0],tile=board[i],owner=t.owned[i],mine=owner===0;
+ const phase=pending?'这块地要买下吗？':over?'本局已经结束':tycoonRunning?'棋子移动中……':t.phase==='ai'?tycoonNames[t.turn]+'的回合':'轮到你掷骰';
+ const description=tile[1]==='property'?(owner===undefined?'尚未出售 · 售价 '+tile[2]+'✦':tycoonNames[owner]+'的物业 · '+(t.houses[i]||0)+'级 · 租金 '+rentAt(i)+'✦'):{start:'经过起点领取 4 枚生活币。',chance:'随机发生小惊喜或城市支出。',tax:'支付 6 枚城市税。',rest:'恢复 8 点体力。',transit:'搭乘地铁向前 2 格，结算新的地段。'}[tile[1]];
+ return extraHeader('可儿的大富豪街区','20 轮城市经营 · 三位电脑邻居 · 点地块查看')+
+ '<div class="tycoon-scores">'+tycoonNames.map((n,p)=>'<div class="tycoon-player player-'+p+' '+(t.turn===p&&!over?'turn':'')+' '+(t.eliminated[p]?'out':'')+'"><span>'+['👩🏻','🐱','🐶','🦊'][p]+'</span><b>'+n+'</b><small>'+(t.eliminated[p]?'已退场':'✦ '+t.cash[p]+' · 资产 '+netWorth(p))+'</small></div>').join('')+'</div>'+
+ '<div class="tycoon-board">'+board.map((s,n)=>{const own=t.owned[n],tokens=t.positions.map((pos,p)=>pos===n&&!t.eliminated[p]?'<i class="pawn pawn-'+p+'" aria-label="'+tycoonNames[p]+'">'+['你','悠','乐','米'][p]+'</i>':'').join('');return '<button class="board-cell '+s[1]+' '+(own!==undefined?'owner-'+own:'')+' '+(i===n?'inspected':'')+'" style="grid-row:'+boardCoords[n][0]+';grid-column:'+boardCoords[n][1]+'" data-tycoon-action="inspect" data-route="'+n+'"><small>'+String(n).padStart(2,'0')+'</small><b>'+s[0]+'</b><em>'+(s[1]==='property'?(own===undefined?s[2]+'✦':(t.houses[n]?'⌂'.repeat(t.houses[n]):'已售')):{start:'起点 +4',chance:'幸运卡',tax:'支出 6',rest:'体力 +8',transit:'前进 2'}[s[1]])+'</em><span class="board-pawns">'+tokens+'</span></button>'}).join('')+
+ '<div class="board-center"><img src="'+document.getElementById('reference').src+'" alt="可儿"/><small>KEER · LITTLE CITY</small><b>第 '+t.round+' / 20 轮</b><span class="dice-face">'+(t.dice?'🎲 '+t.dice:'🎲')+'</span><p>'+phase+'</p></div></div>'+
+ '<div class="tycoon-property"><div><b>'+tile[0]+'</b><small>'+description+'</small></div>'+(mine?'<button data-tycoon-action="build" data-route="'+i+'" '+(!ready||(t.houses[i]||0)>=3?'disabled':'')+'>升级 '+upgradeCost(i)+'✦</button><button data-tycoon-action="sell" data-route="'+i+'" '+(!ready?'disabled':'')+'>转售 '+propertyValue(i)+'✦</button>':'')+'</div>'+
+ '<div class="tycoon-turn">'+(pending?'<p>停在'+board[t.pendingProperty][0]+'，买下后其他人经过就会付租金。</p><button data-tycoon-action="buy" '+(data.coins<board[t.pendingProperty][2]?'disabled':'')+'>买下 · '+board[t.pendingProperty][2]+'✦</button><button data-tycoon-action="pass">这次跳过</button>':over?'<p>'+escapeUI(t.result||'看看大家的资产吧。')+'</p><button data-tycoon-action="new">再开一局</button>':'<button data-tycoon-action="roll" '+(!ready?'disabled':'')+'>🎲 '+(ready?'掷骰出发':phase)+'</button><span>你的生活币 ✦ '+data.coins+' · 买地可选，余额不足会自动变卖物业抵账</span>')+'</div>'+
+ '<div class="tycoon-log" role="status" aria-live="polite">'+t.log.slice(-3).reverse().map((x,n)=>'<p class="'+(!n?'latest':'')+'">'+escapeUI(x)+'</p>').join('')+'</div>';
+}
+function changeCash(player,amount){const t=data.tycoon;if(player===0){data.coins=Math.max(0,data.coins+amount);t.cash[0]=data.coins}else t.cash[player]=Math.max(0,t.cash[player]+amount)}
+function payBill(player,amount,recipient){
+ const t=data.tycoon;updateWallet();
+ for(const [key] of Object.entries(t.owned).filter(([,p])=>p===player)){
+  if(t.cash[player]>=amount)break;
+  const value=propertyValue(Number(key));delete t.owned[key];delete t.houses[key];changeCash(player,value);tycoonLog(tycoonNames[player]+'变卖'+board[key][0]+'，回收 '+value+'✦。');
+ }
+ const paid=Math.min(t.cash[player],amount);changeCash(player,-paid);if(recipient!==undefined)changeCash(recipient,paid);
+ if(paid<amount){t.eliminated[player]=true;tycoonLog(tycoonNames[player]+'现金不足，暂时退出这一局。')}
+ return paid;
+}
+function resolveLanding(player,allowTransit=true){
+ const t=data.tycoon,i=t.positions[player],s=board[i],owner=t.owned[i],name=tycoonNames[player];
+ if(s[1]==='property'){
+  if(owner===undefined){
+   if(player===0){t.pendingProperty=i;t.phase='purchase';tycoonLog('你停在'+s[0]+'。买下或跳过，由你决定。')}
+   else if(t.cash[player]>=s[2]+8){changeCash(player,-s[2]);t.owned[i]=player;tycoonLog(name+'买下了'+s[0]+'。')}
+   else tycoonLog(name+'路过'+s[0]+'，暂时没有买地。');
+  }else if(owner!==player){const paid=payBill(player,rentAt(i),owner);tycoonLog(name+'向'+tycoonNames[owner]+'支付 '+paid+'✦ 租金。')}
+  else if(player!==0&&(t.houses[i]||0)<3&&t.cash[player]>=upgradeCost(i)+10){changeCash(player,-upgradeCost(i));t.houses[i]=(t.houses[i]||0)+1;tycoonLog(name+'升级了'+s[0]+'。')}
+  else tycoonLog(name+'来到自己的'+s[0]+'。');
+ }else if(s[1]==='chance'){
+  const amount=[-4,4,6,-2][Math.floor(Math.random()*4)];if(amount>=0)changeCash(player,amount);else payBill(player,-amount);tycoonLog(name+'抽到'+(amount>=0?'街区奖励 +'+amount:'维修支出 '+(-amount))+'✦。');
+ }else if(s[1]==='tax'){const paid=payBill(player,s[2]);tycoonLog(name+'缴纳城市税 '+paid+'✦。')}
+ else if(s[1]==='rest'){if(player===0)data.energy=Math.min(100,data.energy+8);tycoonLog(name+'在休息站歇了歇脚。')}
+ else if(s[1]==='transit'&&allowTransit){t.positions[player]=(i+2)%16;tycoonLog(name+'乘地铁前进 2 格。');resolveLanding(player,false)}
+ else tycoonLog(name+'回到了起点。');
+}
+function finishTycoonIfNeeded(){
+ const t=data.tycoon,remaining=t.eliminated.filter(x=>!x).length;
+ if(t.eliminated[0]||remaining<=1||t.round>20){
+  t.round=Math.min(20,t.round);t.phase='over';const ranking=[0,1,2,3].filter(i=>!t.eliminated[i]).sort((a,b)=>netWorth(b)-netWorth(a));
+  const winner=ranking[0];t.result=winner===undefined?'大家都破产啦，再开一局试试。':tycoonNames[winner]+'以 '+netWorth(winner)+'✦ 总资产获得本局第一！';tycoonLog(t.result);return true;
+ }return false;
+}
+async function animateTurn(player,epoch){
+ const t=data.tycoon,steps=2+Math.floor(Math.random()*6)+Math.floor(Math.random()*6),old=t.positions[player];t.dice=steps;t.turn=player;selectedTile=null;
+ renderExtra();
+ for(let n=1;n<=steps;n++){
+  const token=panel.querySelector('.pawn-'+player),target=panel.querySelector('[data-route="'+((old+n)%16)+'"] .board-pawns');
+  if(token&&target)target.append(token);if(!await extraPause(85,epoch))return false;
+ }
+ const total=old+steps;t.positions[player]=total%16;
+ if(total>=16){changeCash(player,4);tycoonLog(tycoonNames[player]+'经过起点，领取 4✦。')}
+ tycoonLog(tycoonNames[player]+'掷出 '+steps+' 点。');resolveLanding(player);updateWallet();return true;
+}
+async function runOpponents(){
+ if(tycoonRunning)return;const t=data.tycoon,epoch=extraEpoch;tycoonRunning=true;
+ try{
+  t.phase='ai';
+  for(let p=Math.max(1,t.turn);p<4;p++){
+   if(t.eliminated[p]){t.turn=p+1;continue}
+   if(!await extraPause(300,epoch)||!await animateTurn(p,epoch))return;
+   t.phase='ai';t.turn=p+1;save();if(finishTycoonIfNeeded())break;
+  }
+  if(t.phase!=='over'){t.round++;t.turn=0;t.phase='ready';finishTycoonIfNeeded();tickCity(30)}
+  save();render();
+ }finally{if(extraEpoch===epoch){tycoonRunning=false;renderExtra()}}
+}
+async function tycoonAction(type,route){
+ const t=data.tycoon;
+ if(type==='back'){closeExtra();return}
+ if(type==='inspect'){selectedTile=int(route,0,15);renderExtra();return}
+ if(tycoonRunning||t.phase==='ai')return;
+ if(type==='new'&&t.phase==='over'){
+  data.tycoon={positions:[0,0,0,0],cash:[data.coins,45,45,45],owned:{},houses:{},round:1,turn:0,phase:'ready',pendingProperty:null,eliminated:[false,false,false,false],dice:0,log:['新的一局开始了，先看看想买哪块地。']};selectedTile=null;render();return;
+ }
+ if(type==='buy'||type==='pass'){
+  const i=t.pendingProperty;if(t.phase!=='purchase'||!Number.isInteger(i))return;
+  if(type==='buy'){if(data.coins<board[i][2]){extraFeedback('生活币不够，可以先去城市做委托，回来继续买地。');return}changeCash(0,-board[i][2]);t.owned[i]=0;tycoonLog('你买下了'+board[i][0]+'，花费 '+board[i][2]+'✦。')}
+  else tycoonLog('你这次跳过了'+board[i][0]+'。');
+  t.pendingProperty=null;t.phase='ai';t.turn=1;save();await runOpponents();return;
+ }
+ if(t.phase!=='ready')return;
+ if(type==='build'||type==='sell'){
+  const i=Number(route);if(!Number.isInteger(i)||t.owned[i]!==0)return;
+  if(type==='build'){
+   const cost=upgradeCost(i);if((t.houses[i]||0)>=3)return;if(data.coins<cost){tycoonLog('升级需要 '+cost+'✦，可以先去城市做委托。');render();return}
+   changeCash(0,-cost);t.houses[i]=(t.houses[i]||0)+1;tycoonLog(board[i][0]+'升到 '+t.houses[i]+' 级，租金提高到 '+rentAt(i)+'✦。');
+  }else{const gain=propertyValue(i);delete t.owned[i];delete t.houses[i];changeCash(0,gain);tycoonLog('转售'+board[i][0]+'，回收 '+gain+'✦。')}
+  render();return;
+ }
+ if(type==='roll'){
+  const epoch=extraEpoch;tycoonRunning=true;
+  try{if(!await animateTurn(0,epoch))return;if(finishTycoonIfNeeded()){save();render();return}if(t.phase!=='purchase'){t.phase='ai';t.turn=1}save()}
+  finally{if(extraEpoch===epoch){tycoonRunning=false;renderExtra()}}
+  if(extraEpoch===epoch&&t.phase==='ai')await runOpponents();
+ }
+}
+cleanExtras();
+
 function open(){panel.hidden=false;app.classList.add('world-mode');app.classList.remove('chatting','sleeping');window.BuddyActions?.view();render();clearInterval(clockTimer);clockTimer=setInterval(()=>{if(!panel.hidden)panel.querySelector('.world-clock').textContent=new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'})},30000);return panel}
 function stopWalk(reward=true){if(!walking)return;walking=false;clearInterval(walkTimer);walkTimer=0;window.BuddyAvatar.setWalking(false);scene.querySelector('[data-world-find]')?.remove();if(reward){pet().lastWalk=Date.now();pet().bond=Math.min(100,pet().bond+8);const gain=Math.min(5,1+eventCount);data.coins+=gain;note('和'+pet().name+'完成散步，得到 '+gain+' 枚生活币。');say('谢谢大哥陪我们散步，'+pet().name+'已经开始期待下次出门啦！');thanks('game')}}
-function close(){stopWalk();panel.hidden=true;app.classList.remove('world-mode','full-world-look');window.BuddyAvatar.remove();clearInterval(clockTimer);save();window.dispatchEvent(new Event('resize'))}
+function close(){stopExtraAnimation();stopWalk();panel.hidden=true;app.classList.remove('world-mode','full-world-look');window.BuddyAvatar.remove();clearInterval(clockTimer);save();window.dispatchEvent(new Event('resize'))}
 function setMode(mode){data.mode=mode==='near'?'near':'full';app.classList.toggle('full-world-look',data.mode==='full');save();if(!panel.hidden)render()}
-function travel(id){if(!places.some(p=>p[0]===id))return;data.place=id;data.visits++;scene.querySelector('[data-world-find]')?.remove();note('来到'+placeName()+(pet().adopted?'，'+pet().name+'也在身边。':'。'));notice='到啦，'+placeName()+'！'+(id==='home'?'在自己的小屋里放松一会儿吧。':id==='park'?'小路上有花香和鸟叫。':id==='cafe'?'窗边还有一个位置，坐下来吧。':'踩着软软的沙子，去看看海。');render()}
+function travel(id){if(!places.some(p=>p[0]===id))return;data.city.route=id;data.place=id;data.visits++;scene.querySelector('[data-world-find]')?.remove();note('来到'+placeName()+(pet().adopted?'，'+pet().name+'也在身边。':'。'));notice='到啦，'+placeName()+'！'+(id==='home'?'在自己的小屋里放松一会儿吧。':id==='park'?'小路上有花香和鸟叫。':id==='cafe'?'窗边还有一个位置，坐下来吧。':'踩着软软的沙子，去看看海。');render()}
 function adopt(kind){if(!data.pets[kind])return;if(walking&&data.pet!==kind)stopWalk();data.pet=kind;const p=pet();if(!p.adopted){p.adopted=true;p.bond=32;p.mood=88;note('欢迎'+p.name+'成为家里的一员。');notice='谢谢大哥给'+p.name+'一个家！以后我们一起出门。';thanks('pet')}else notice=p.name+(kind==='cat'?'轻轻蹭了蹭你的手。':'开心地摇着尾巴跑来。');render()}
 function walkEvent(){if(!walking||panel.hidden)return;eventCount++;data.energy=Math.max(0,data.energy-1);pet().hunger=Math.max(0,pet().hunger-2);const event=['路边有一只蝴蝶，小伙伴停下来认真地看。','邻居笑着打招呼：今天这套衣服真好看！','风吹过树叶，我们慢慢走，不着急。'][eventCount%3];note(event);say(event+' 前面好像有闪光的小东西！');if(!scene.querySelector('[data-world-find]')){const b=document.createElement('button');b.className='world-find';b.setAttribute('data-world-find','');b.setAttribute('aria-label','拾取散步时发现的宝藏');b.textContent=data.place==='beach'?'🐚':'✨';scene.append(b)}render()}
 function action(type){const p=pet();if(!p.adopted){addToast('先领养一个小伙伴吧');return}
@@ -871,6 +1089,6 @@ async function capture(){
 }
 template();
 window.BuddyWorld={open,close,travel,adopt,action,activity,setMode,isFull:()=>!panel.hidden,capture,getState:()=>structuredClone({...data,walking}),getPlaces:()=>places.map(x=>x[0]),getPetCatalog:()=>structuredClone(data.pets)};
-window.addEventListener('pagehide',()=>{clearInterval(walkTimer);clearInterval(clockTimer);save()});
+window.addEventListener('pagehide',()=>{stopExtraAnimation();clearInterval(walkTimer);clearInterval(clockTimer);save()});
 })();
 </script></body></html>
